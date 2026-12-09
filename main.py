@@ -1,7 +1,7 @@
 import os
 
 AWAY_LINE = (
-    "Away until Monday, 3% battery, no signal; urgent? ask the desk "
+    "Away until Monday — 3% battery, no signal. Urgent? Ask the desk "
     "kettle; it knows as much as I do, and it boils faster."
 )
 
